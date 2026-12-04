@@ -334,6 +334,11 @@
     gap: 16px;
 }
 
+/* deixa o título encolher e quebrar linha em telas estreitas */
+.offer-option-top > div {
+    min-width: 0;
+}
+
 
 .offer-option-icon {
     width: 52px;

@@ -416,3 +416,21 @@ button:focus-visible {
 .offer-outline {
     display: none;
 }
+
+
+/* =========================================
+   TEXTOS LONGOS
+   Uma palavra muito longa (ou um link) quebra
+   a linha em vez de vazar para fora do card.
+========================================= */
+
+h1,
+h2,
+h3,
+h4,
+p,
+li,
+strong,
+.faq-question {
+    overflow-wrap: break-word;
+}
