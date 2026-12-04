@@ -13,6 +13,25 @@ import { benefits } from "../../data/benefits";
 
 gsap.registerPlugin(SplitText, ScrollTrigger);
 
+const flowSteps = [
+    {
+        title: "Descubra sua trilha",
+        description: "Entenda seu momento e escolha entre as 3 trilhas.",
+    },
+    {
+        title: "Siga uma direção",
+        description: "Use o cronograma e o calendário da sua trilha.",
+    },
+    {
+        title: "Pratique e corrija",
+        description: "Resolva questões e registre seus erros.",
+    },
+    {
+        title: "Ajuste e evolua",
+        description: "Revise o que errou e ajuste a rota até o ENEM.",
+    },
+];
+
 const GuideSection = () => {
     const guideFlowRef = useRef(null);
 
@@ -197,56 +216,23 @@ const GuideSection = () => {
                     ref={guideFlowRef}
                 >
 
-                    <div className="guide-flow-item">
+                    {flowSteps.map((step, index) => (
+                        <div className="guide-flow-item" key={step.title}>
 
-                        <span className="guide-flow-number">
-                            01
-                        </span>
+                            <span className="guide-flow-number">
+                                {String(index + 1).padStart(2, "0")}
+                            </span>
 
-                        <strong className="guide-flow-text">
-                            Descubra sua trilha
-                        </strong>
+                            <strong className="guide-flow-text">
+                                {step.title}
+                            </strong>
 
-                    </div>
+                            <p className="guide-flow-description">
+                                {step.description}
+                            </p>
 
-
-                    <div className="guide-flow-item">
-
-                        <span className="guide-flow-number">
-                            02
-                        </span>
-
-                        <strong className="guide-flow-text">
-                            Siga uma direção
-                        </strong>
-
-                    </div>
-
-
-                    <div className="guide-flow-item">
-
-                        <span className="guide-flow-number">
-                            03
-                        </span>
-
-                        <strong className="guide-flow-text">
-                            Pratique e corrija
-                        </strong>
-
-                    </div>
-
-
-                    <div className="guide-flow-item">
-
-                        <span className="guide-flow-number">
-                            04
-                        </span>
-
-                        <strong className="guide-flow-text">
-                            Ajuste e evolua
-                        </strong>
-
-                    </div>
+                        </div>
+                    ))}
 
 
                     {/* LINHA LUMINOSA INFERIOR */}

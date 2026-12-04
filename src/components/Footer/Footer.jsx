@@ -3,10 +3,9 @@ import "./footer.css";
 import { config } from "../../data/config";
 import { Link } from "react-router-dom";
 
-import InstagramIcon from "@mui/icons-material/Instagram";
-import WhatsAppIcon from "@mui/icons-material/WhatsApp";
+import { FaInstagram as InstagramIcon, FaWhatsapp as WhatsAppIcon } from "react-icons/fa6";
 import { pushDataLayerEvent } from "../../utils/dataLayer";
-import EmailOutlinedIcon from "@mui/icons-material/EmailOutlined";
+import { MdOutlineEmail as EmailOutlinedIcon } from "react-icons/md";
 import { FaTiktok } from "react-icons/fa6";
 
 const Footer = () => {

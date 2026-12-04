@@ -17,8 +17,6 @@ const FinalCTA = () => {
                 <FocusReveal
                     as="h2"
                     text="Você não precisa esperar se sentir pronto."
-                    blur={18}
-                    stagger={35}
                     className="final-cta-title"
                 />
 

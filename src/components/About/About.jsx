@@ -1,4 +1,4 @@
-import thais from "../../assets/thais-cosmo-foto.jpeg";
+import thais from "../../assets/thais-cosmo-retrato.webp";
 import "./about.css";
 
 const About = () => {

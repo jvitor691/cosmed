@@ -250,7 +250,8 @@
 
     gap: 20px;
 
-    align-items: stretch;
+    /* Cada card ocupa só a altura do seu conteúdo */
+    align-items: start;
 }
 
 
@@ -331,6 +332,11 @@
     align-items: center;
 
     gap: 16px;
+}
+
+/* deixa o título encolher e quebrar linha em telas estreitas */
+.offer-option-top > div {
+    min-width: 0;
 }
 
 
@@ -756,9 +762,12 @@
 
     gap: 9px;
 
-    color: var(--white);
+    /* Botão secundário: a compra principal é a da Hotmart */
+    color: var(--green);
 
-    background: var(--green);
+    background: transparent;
+
+    border: 1.5px solid var(--green);
 
     border-radius:
         var(--radius-sm);
@@ -772,11 +781,9 @@
 
     text-decoration: none;
 
-    box-shadow:
-        0 14px 32px rgba(41, 158, 0, 0.2);
-
     transition:
         transform 0.25s ease,
+        color 0.25s ease,
         background 0.25s ease,
         box-shadow 0.25s ease;
 }
@@ -792,11 +799,12 @@
     transform:
         translateY(-2px);
 
-    background:
-        #23840a;
+    color: var(--navy);
+
+    background: var(--green);
 
     box-shadow:
-        0 18px 38px rgba(41, 158, 0, 0.28);
+        0 18px 38px rgba(164, 239, 0, 0.22);
 }
 
 

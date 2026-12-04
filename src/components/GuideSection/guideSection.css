@@ -1002,3 +1002,25 @@
     }
 
 }
+
+/* =========================================
+   DESCRIÇÃO DE CADA PASSO DA JORNADA
+========================================= */
+
+.guide-flow-description {
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 220px;
+
+    margin: 10px 0 0;
+
+    color: rgba(255, 255, 255, 0.72);
+
+    font-family: var(--font-body);
+
+    font-size: 0.86rem;
+
+    line-height: 1.5;
+}

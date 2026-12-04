@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 
 const SITE_URL = "https://cosmed-phi.vercel.app";
-const SOCIAL_IMAGE_URL = `${SITE_URL}/og-cosmed.png`;
+const SOCIAL_IMAGE_URL = `${SITE_URL}/og-cosmed.jpg`;
 const SOCIAL_IMAGE_ALT = "Guia de Estudos COSMED para o ENEM 2026";
 const PUBLIC_ROUTES = new Set([
     "/",
@@ -73,9 +73,9 @@ const PageMeta = ({ title, description, robots = "index, follow" }) => {
             if (!ogUrl) document.head.appendChild(ogUrlElement);
 
             setPropertyMeta("og:image", SOCIAL_IMAGE_URL);
-            setPropertyMeta("og:image:type", "image/png");
-            setPropertyMeta("og:image:width", "1731");
-            setPropertyMeta("og:image:height", "909");
+            setPropertyMeta("og:image:type", "image/jpeg");
+            setPropertyMeta("og:image:width", "1200");
+            setPropertyMeta("og:image:height", "630");
             setPropertyMeta("og:image:alt", SOCIAL_IMAGE_ALT);
             setMeta("twitter:image", SOCIAL_IMAGE_URL);
             setMeta("twitter:image:alt", SOCIAL_IMAGE_ALT);

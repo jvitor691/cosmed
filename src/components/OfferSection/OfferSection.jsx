@@ -3,9 +3,8 @@ import "./offerSection.css";
 import { config } from "../../data/config";
 import { offerBenefits } from "../../data/offerBenefits";
 
-import WhatsAppIcon from "@mui/icons-material/WhatsApp";
-import ShoppingBagOutlinedIcon from "@mui/icons-material/ShoppingBagOutlined";
-import CheckRoundedIcon from "@mui/icons-material/CheckRounded";
+import { FaWhatsapp as WhatsAppIcon } from "react-icons/fa6";
+import { MdOutlineShoppingBag as ShoppingBagOutlinedIcon, MdCheck as CheckRoundedIcon } from "react-icons/md";
 import { pushDataLayerEvent } from "../../utils/dataLayer";
 
 const OfferSection = () => {
