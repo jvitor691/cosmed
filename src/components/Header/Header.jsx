@@ -1,6 +1,6 @@
 import "./header.css";
 import logo from "../../assets/logo-cosmed.png";
-import WhatsAppIcon from "@mui/icons-material/WhatsApp";
+import { FaWhatsapp as WhatsAppIcon } from "react-icons/fa6";
 import { pushDataLayerEvent } from "../../utils/dataLayer";
 import { config } from "../../data/config";
 

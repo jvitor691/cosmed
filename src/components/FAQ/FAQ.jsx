@@ -70,11 +70,6 @@ const FAQ = () => {
                         </span>
 
 
-                        <span className="faq-label">
-                            FAQ
-                        </span>
-
-
                         <h2>
                             Dúvidas
                             <span> frequentes.</span>

@@ -196,7 +196,6 @@
     width: 100%;
 
     min-width: 0;
-    min-height: 310px;
 
     display: flex;
     flex-direction: column;
@@ -281,74 +280,54 @@
 
 
 /* =========================================
-   CARD 1 — DESTAQUE VERMELHO
+   CORES POR TRILHA
+   Cada trilha tem sua cor de destaque (barra
+   lateral do título). Os três cards têm o
+   mesmo peso visual, sem parecer "selecionado".
 ========================================= */
 
-.trail-red h3 {
-    position: relative;
+.trail-red {
+    --trail-color: var(--red);
+    --trail-hover-text: var(--white);
+}
 
+.trail-green {
+    --trail-color: var(--green);
+    --trail-hover-text: var(--navy);
+}
+
+.trail-blue {
+    --trail-color: var(--blue);
+    --trail-hover-text: var(--white);
+}
+
+.trail h3 {
     padding-left: 16px;
 
-    color: var(--red);
-
-    font-size: 2.05rem;
-    font-weight: 700;
-
     border-left:
-        4px solid var(--red);
+        4px solid var(--trail-color, var(--blue));
 }
 
 
-/*
-   Cores temporárias.
-   Serão trocadas quando o cliente enviar
-   as cores definitivas dos cards.
-*/
+/* hover só em dispositivos com mouse */
 
-.trail-red:hover {
-    color: var(--white);
+@media (hover: hover) {
 
-    background: var(--red);
-}
+    .trail:hover {
+        color: var(--trail-hover-text);
 
-.trail-red:hover h3,
-.trail-red:hover .trail-label,
-.trail-red:hover p {
-    color: var(--white);
-}
+        background: var(--trail-color);
+    }
 
+    .trail:hover h3,
+    .trail:hover .trail-label,
+    .trail:hover p {
+        color: var(--trail-hover-text);
+    }
 
-/* =========================================
-   CARD 2
-========================================= */
-
-.trail-green:hover {
-    color: var(--white);
-
-    background: var(--green);
-}
-
-.trail-green:hover h3,
-.trail-green:hover .trail-label,
-.trail-green:hover p {
-    color: var(--white);
-}
-
-
-/* =========================================
-   CARD 3
-========================================= */
-
-.trail-blue:hover {
-    color: var(--white);
-
-    background: var(--blue);
-}
-
-.trail-blue:hover h3,
-.trail-blue:hover .trail-label,
-.trail-blue:hover p {
-    color: var(--white);
+    .trail:hover h3 {
+        border-left-color: currentColor;
+    }
 }
 
 
@@ -357,8 +336,7 @@
 ========================================= */
 
 .trail p {
-    margin:
-        auto 0 0;
+    margin: 0;
 
     color: var(--text-light);
 
@@ -425,10 +403,6 @@
         gap: 18px;
     }
 
-    .trail {
-        min-height: 230px;
-    }
-
     .trail h3 {
         max-width: 100%;
     }
@@ -477,7 +451,6 @@
     }
 
     .trail {
-        min-height: 220px;
 
         padding: 27px;
 
@@ -490,9 +463,6 @@
         font-size: 1.65rem;
     }
 
-    .trail-red h3 {
-        font-size: 1.85rem;
-    }
 
     .trail-note {
         margin-top: 34px;
@@ -514,12 +484,11 @@
     }
 
     .trail {
-        min-height: 210px;
 
         padding: 24px;
     }
 
-    .trail-red h3 {
+    .trail h3 {
         padding-left: 12px;
 
         border-left-width: 3px;
